@@ -1,30 +1,146 @@
+<!DOCTYPE html>
 <html lang="es">
 <head>
-<meta name="description" content="...">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
 <header>
-    <a href="#">
-    
-    </a>
-<nav><img src="" alt="" srcset="">
-    <ul>
-        <li>
+    <nav>
+        <h2>Brian</h2>
 
-        </li>
-        <li>
-        Proyectos
-        </li>
-        <li>
-        Contacto  
-        </li>
-    </ul>
-</nav>
-
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#sobre">Sobre mí</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
 </header>
-<main></main>
-<section></section>
-<footer></footer>
-</body>
 
+<section class="hero" id="inicio">
+
+    <div class="contenido">
+
+        <h1>Hola, soy <span>Brian</span></h1>
+
+        <h3 id="texto"></h3>
+
+        <p>
+            Desarrollo sitios web modernos, responsivos
+            y con una excelente experiencia visual.
+        </p>
+
+        <a href="#proyectos" class="btn">Ver Proyectos</a>
+
+    </div>
+
+</section>
+
+<section id="sobre" class="sobre">
+
+    <h2>Sobre mí</h2>
+
+    <p>
+        Soy estudiante apasionado por el desarrollo web,
+        creando interfaces modernas utilizando HTML, CSS
+        y JavaScript.
+    </p>
+
+</section>
+
+<section id="habilidades">
+
+    <h2>Habilidades</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <i class="fa-brands fa-html5"></i>
+            <h3>HTML</h3>
+        </div>
+
+        <div class="card">
+            <i class="fa-brands fa-css3-alt"></i>
+            <h3>CSS</h3>
+        </div>
+
+        <div class="card">
+            <i class="fa-brands fa-js"></i>
+            <h3>JavaScript</h3>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-database"></i>
+            <h3>MySQL</h3>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="proyectos">
+
+<h2>Mis Proyectos</h2>
+
+<div class="proyectos">
+
+<div class="proyecto">
+<h3>Sistema Polideportivo</h3>
+<p>Proyecto de gestión de Polideportivo.</p>
+<button>Ver más</button>
+</div>
+
+<div class="proyecto">
+<h3>Portafolio Web</h3>
+<p>Diseño moderno con HTML y CSS.</p>
+<button>Ver más</button>
+</div>
+
+
+</div>
+
+</section>
+
+<section id="contacto">
+
+<h2>Contacto</h2>
+
+<form>
+
+<input type="text" placeholder="Nombre">
+
+<input type="email" placeholder="Correo">
+
+<textarea placeholder="Mensaje"></textarea>
+
+<button>Enviar</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>© 2026 Brian | Mi Portafolio</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
 </html>
